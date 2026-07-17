@@ -3,4 +3,4 @@
   then there might problem with the "Script Execution Order" in project settings
   <img width="948" height="578" alt="image" src="https://github.com/user-attachments/assets/1ed5b49b-1065-4840-af0a-4dd45d3aef82" />
 
-  * I have set the Pool Manager script to execute first and then Generate Nodes and AStarManager.
+  * I have set the priority for Pool Manager script to execute first and then Generate Nodes and AStarManager.
