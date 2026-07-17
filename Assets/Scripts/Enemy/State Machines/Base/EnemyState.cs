@@ -1,0 +1,28 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+// This script acts as a Base class for all Enemy State 
+
+public class EnemyState
+{
+    protected Enemy enemy;
+    protected EnemyStateMachine enemyStateMachine;
+
+    public EnemyState(Enemy enemy, EnemyStateMachine enemyStateMachine)
+    {
+        this.enemy = enemy;
+        this.enemyStateMachine = enemyStateMachine;
+    }
+
+    public virtual void EnterState() { }
+
+    public virtual void ExitState() { }
+
+    public virtual void FrameUpdate() { }
+
+    public virtual void PhysicsUpdate() { }
+
+    public virtual void LateFrameUpdate() { }
+
+}
